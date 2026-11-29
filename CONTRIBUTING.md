@@ -151,3 +151,5 @@ Corpus documents (only the manifest is versioned), model weights, vector-store
 data, API keys, anything over 5 MB. `git add` explicit paths only, never
 `git add -A`: `.gitignore` allowlists exactly four report files by name and
 everything else under `eval/reports/` is ignored.
+
+As versões SemVer são criadas sozinhas a cada push em `main`; veja a seção "Versões" do README para forçar minor ou major.
