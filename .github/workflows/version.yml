@@ -1,0 +1,66 @@
+name: Versão
+
+# Every push to the default branch gets the next SemVer tag and a GitHub Release.
+# The bump comes from the commit messages since the last tag; see "Versões" in the README.
+on:
+  push:
+    branches: [main]
+
+# Runs one at a time so two quick pushes can never pick the same version number.
+concurrency:
+  group: semver-tagging
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  tag-and-release:
+    runs-on: ubuntu-latest
+    steps:
+      # Full history is needed to find the last tag and read the commits after it.
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
+        with:
+          fetch-depth: 0
+
+      - name: Create tag and release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+
+          # A commit that already carries a version tag needs nothing more (re-runs, manual tags).
+          if git tag --points-at HEAD | grep -Eq '^v[0-9]+\.[0-9]+\.[0-9]+$'; then
+            echo "HEAD already has a version tag."
+            exit 0
+          fi
+
+          latest=$(git tag --list 'v*' --sort=-v:refname | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' | head -n 1 || true)
+
+          if [ -z "$latest" ]; then
+            next="v0.1.0"
+          else
+            # Merge commits are ignored because their text only repeats the branch name.
+            messages=$(git log --no-merges --format='%s%n%b' "$latest..HEAD")
+
+            # Anything that is not a breaking change or a feature is a patch, so repos
+            # without Conventional Commits still get a new version on every push.
+            bump="patch"
+            if grep -Eq '^[a-z]+(\([^)]*\))?!:|^BREAKING[ -]CHANGE|\[major\]' <<<"$messages"; then
+              bump="major"
+            elif grep -Eq '^feat(\([^)]*\))?:|\[minor\]' <<<"$messages"; then
+              bump="minor"
+            fi
+
+            IFS=. read -r major minor patch <<<"${latest#v}"
+            case "$bump" in
+              major) next="v$((major + 1)).0.0" ;;
+              minor) next="v${major}.$((minor + 1)).0" ;;
+              patch) next="v${major}.${minor}.$((patch + 1))" ;;
+            esac
+          fi
+
+          echo "Releasing $next (previous: ${latest:-none})."
+          git tag "$next"
+          git push origin "$next"
+          gh release create "$next" --title "$next" --generate-notes --verify-tag
