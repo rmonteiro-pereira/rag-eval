@@ -71,6 +71,9 @@ Macro-averaged over 49 answerable rows. `r1-disamb` and `r1-rev` are the probes
 | `hybrid+metadata` | 0.191 | 0.466 | 0.592 | 0.898 | **1.000** | 0.619 | 0.736 | 7 | **1.000** | 0.375 |
 | **`hybrid+rerank+metadata`** | 0.186 | 0.467 | 0.592 | **0.959** | 0.959 | **0.620** | **0.741** | 2217 | **1.000** | **0.500** |
 
+`bm25` and `hybrid+rerank` score slightly lower than in earlier versions of this
+table because four gold rows were reworded, not because retrieval changed.
+
 Latencies exclude bge-m3 query encoding, which is identical for every arm using
 dense retrieval and was measured once at **75 ms median / 84 ms p95** on CPU. Add
 it back for end-to-end numbers. (The first version of this report did *not*
