@@ -30,8 +30,8 @@ times out of 41**.
 | | MRR | hit@5 | nDCG@10 | recall@5 | rank-1 correct meeting |
 |---|--:|--:|--:|--:|--:|
 | `dense` — the M1 baseline | 0.191 | 0.367 | 0.161 | 0.149 | 0.098 |
-| **`hybrid+rerank+metadata`** — the M4 winner | **0.741** | **0.959** | **0.623** | **0.467** | **1.000** |
-| Δ | **+0.550** | **+0.592** | **+0.462** | **+0.318** | **+0.902** |
+| **`hybrid+rerank+metadata`** — the M4 winner | **0.741** | **0.959** | **0.620** | **0.467** | **1.000** |
+| Δ | **+0.550** | **+0.592** | **+0.459** | **+0.318** | **+0.902** |
 
 Seven arms, laid out as **controlled pairs differing in one component** rather than as a
 cumulative ladder — because two middle rungs are *worse* than rungs below them. Three
@@ -45,8 +45,8 @@ findings a leaderboard would have hidden:
 2. **The expensive, fashionable component did not pay for itself.** The cross-encoder
    reranker costs **+2.2 s of p95 latency** and buys **+0.005 MRR** — 95% CI
    [−0.103, +0.115], p = 0.93. That is nothing, precisely measured. Without the
-   metadata filter its point estimates are negative (MRR −0.039, rank-1 meeting
-   −0.146) but both intervals include zero (p = 0.54 and p = 0.21), so the
+   metadata filter its point estimates are negative (MRR −0.053, rank-1 meeting
+   −0.171) but both intervals include zero (p = 0.43 and p = 0.14), so the
    defensible claim is **"it does not help"**, not "it hurts" — at n=49 this repo
    cannot tell those apart. Under a latency budget it would still be cut.
 3. **Fusing a strong arm with a weak one drags the strong one down.** BM25 alone scores
@@ -69,7 +69,7 @@ per-query data, no re-run required:
 | metadata filter, on `dense` | **+0.498** | [+0.390, +0.605] | 0.0001 |
 | sparse (BM25 fused into dense) | **+0.190** | [+0.111, +0.276] | 0.0001 |
 | the whole stack | **+0.550** | [+0.439, +0.660] | 0.0001 |
-| reranker, *without* the filter | −0.039 | [−0.164, +0.080] | 0.54 |
+| reranker, *without* the filter | −0.053 | [−0.179, +0.069] | 0.43 |
 | reranker, *with* the filter | +0.005 | [−0.103, +0.115] | 0.93 |
 
 The three that matter survive; the two reranker contrasts are indistinguishable
@@ -171,11 +171,11 @@ in **[`docs/REPRODUCE.md`](docs/REPRODUCE.md)**.
 
 ## How much is the test suite worth?
 
-**427 tests pass**, and the mutation score is **74.9%** — of 526 mutants with a covering
+**434 tests pass**, and the mutation score is **74.9%** — of 526 mutants with a covering
 test, 394 were killed and 132 survived, and a further 40 mutants sit in code no
 in-scope test imports at all (69.6% if those count as unkilled).
 
-427 is what `uv run pytest -q -m "not integration"` reports, which is the command CI
+434 is what `uv run pytest -q -m "not integration"` reports, which is the command CI
 runs. It is deliberately not the collected total of 429: the three `integration` tests
 need a live Qdrant, and a figure that moves depending on whether one happens to be
 listening is not a figure worth publishing. `tests/test_published_numbers.py` re-derives
@@ -548,7 +548,7 @@ Dense retrieval only, bge-m3, 636 chunks, 49 answerable gold rows, macro-average
 |---|---|---|---|---|
 | `recall` | 0.053 | 0.085 | 0.149 | 0.194 |
 | `hit_rate` | 0.082 | 0.204 | 0.367 | **0.531** |
-| `nDCG` | 0.071 | 0.098 | 0.138 | 0.161 |
+| `nDCG` | 0.071 | 0.097 | 0.137 | 0.161 |
 
 **MRR = 0.191.** For 47% of gold questions, ten retrieved chunks contained nothing
 relevant at all.
@@ -561,12 +561,12 @@ relevant at all.
 | arm | MRR | hit@5 | nDCG@10 | rank-1 correct meeting | reverse lookup | p95 ms |
 |---|--:|--:|--:|--:|--:|--:|
 | `dense` (M1 baseline) | 0.191 | 0.367 | 0.161 | 0.098 | 0.000 | 7 |
-| `bm25` | 0.382 | 0.592 | 0.271 | 0.927 | 0.375 | 0.5 |
-| `hybrid` | 0.381 | 0.510 | 0.261 | 0.341 | 0.375 | 7 |
-| `hybrid+rerank` | 0.342 | 0.510 | 0.267 | 0.195 | 0.500 | 2553 |
-| `dense+metadata` | 0.689 | 0.878 | 0.603 | 1.000 | 0.000 | 7 |
+| `bm25` | 0.378 | 0.571 | 0.268 | 0.927 | 0.375 | 0.5 |
+| `hybrid` | 0.381 | 0.510 | 0.262 | 0.341 | 0.375 | 7 |
+| `hybrid+rerank` | 0.329 | 0.510 | 0.253 | 0.171 | 0.500 | 2553 |
+| `dense+metadata` | 0.689 | 0.878 | 0.608 | 1.000 | 0.000 | 7 |
 | `hybrid+metadata` | 0.736 | 0.898 | 0.619 | 1.000 | 0.375 | 7 |
-| **`hybrid+rerank+metadata`** | **0.741** | **0.959** | **0.623** | **1.000** | **0.500** | 2217 |
+| **`hybrid+rerank+metadata`** | **0.741** | **0.959** | **0.620** | **1.000** | **0.500** | 2217 |
 
 The honest remaining gap is **reverse lookup** — questions that name no meeting and must
 identify one from content ("*Em qual reuniao a Selic foi reduzida para 12,75% a.a.?*").

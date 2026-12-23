@@ -64,12 +64,15 @@ Macro-averaged over 49 answerable rows. `r1-disamb` and `r1-rev` are the probes
 | arm | recall@1 | recall@5 | hit@1 | hit@5 | hit@10 | nDCG@10 | MRR | p95 ms | r1-disamb | r1-rev |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | `dense` | 0.053 | 0.149 | 0.082 | 0.367 | 0.531 | 0.161 | 0.191 | 7 | 0.098 | 0.000 |
-| `bm25` | 0.090 | 0.217 | 0.245 | 0.592 | 0.694 | 0.271 | 0.382 | 0.5 | 0.927 | 0.375 |
-| `hybrid` | 0.101 | 0.181 | 0.265 | 0.510 | 0.694 | 0.261 | 0.381 | 7 | 0.341 | 0.375 |
-| `hybrid+rerank` | 0.051 | 0.205 | 0.204 | 0.510 | 0.694 | 0.267 | 0.342 | 2553 | 0.195 | 0.500 |
-| `dense+metadata` | 0.194 | 0.472 | 0.571 | 0.878 | 0.918 | 0.603 | 0.689 | 7 | **1.000** | 0.000 |
+| `bm25` | 0.090 | 0.212 | 0.245 | 0.571 | 0.694 | 0.268 | 0.378 | 0.5 | 0.927 | 0.375 |
+| `hybrid` | 0.101 | 0.181 | 0.265 | 0.510 | 0.694 | 0.262 | 0.381 | 7 | 0.341 | 0.375 |
+| `hybrid+rerank` | 0.044 | 0.199 | 0.184 | 0.510 | 0.694 | 0.253 | 0.329 | 2553 | 0.171 | 0.500 |
+| `dense+metadata` | 0.194 | 0.479 | 0.571 | 0.878 | 0.918 | 0.608 | 0.689 | 7 | **1.000** | 0.000 |
 | `hybrid+metadata` | 0.191 | 0.466 | 0.592 | 0.898 | **1.000** | 0.619 | 0.736 | 7 | **1.000** | 0.375 |
-| **`hybrid+rerank+metadata`** | 0.186 | 0.467 | 0.592 | **0.959** | 0.959 | **0.623** | **0.741** | 2217 | **1.000** | **0.500** |
+| **`hybrid+rerank+metadata`** | 0.186 | 0.467 | 0.592 | **0.959** | 0.959 | **0.620** | **0.741** | 2217 | **1.000** | **0.500** |
+
+`bm25` and `hybrid+rerank` score slightly lower than in earlier versions of this
+table because four gold rows were reworded, not because retrieval changed.
 
 Latencies exclude bge-m3 query encoding, which is identical for every arm using
 dense retrieval and was measured once at **75 ms median / 84 ms p95** on CPU. Add
@@ -79,7 +82,7 @@ whichever arm ran first — making `dense` look 13× slower than `dense+metadata
 for strictly less work. The fix is in `eval/ablation.py`.)
 
 **Full stack vs baseline:** MRR **0.191 → 0.741** (+0.550), hit@5 **0.367 →
-0.959** (+0.592), nDCG@10 **0.161 → 0.623** (+0.462), and rank-1 meeting
+0.959** (+0.592), nDCG@10 **0.161 → 0.620** (+0.459), and rank-1 meeting
 accuracy **0.098 → 1.000**.
 
 Note `recall@k` stays low in absolute terms even at the top. That is set recall
@@ -97,15 +100,15 @@ Every delta below now carries a 95% CI and a paired randomisation p-value in
 [`../eval/reports/significance.json`](../eval/reports/significance.json),
 regenerable with `uv run python -m eval.significance` from the committed
 per-query data. Three contrasts clear zero comfortably (p = 0.0001); the two
-reranker contrasts do not (p = 0.54 and p = 0.93).
+reranker contrasts do not (p = 0.43 and p = 0.93).
 
 | component | ΔMRR | Δhit@5 | Δ r1-disamb | Δ p95 ms |
 |---|--:|--:|--:|--:|
 | sparse (BM25 fused into dense) | +0.190 | +0.143 | +0.244 | ~0 |
 | **metadata filter**, on `dense` | **+0.498** | **+0.510** | **+0.902** | ~0 |
 | **metadata filter**, on `hybrid` | **+0.355** | **+0.388** | **+0.659** | ~0 |
-| **metadata filter**, on `hybrid+rerank` | **+0.399** | **+0.449** | **+0.805** | −336 |
-| reranker, *without* the metadata filter | **−0.039** | +0.000 | **−0.146** | +2546 |
+| **metadata filter**, on `hybrid+rerank` | **+0.413** | **+0.449** | **+0.829** | −336 |
+| reranker, *without* the metadata filter | **−0.053** | +0.000 | **−0.171** | +2546 |
 | reranker, *with* the metadata filter | +0.005 | +0.061 | +0.000 | +2210 |
 
 ### 1. The cheapest component won by an order of magnitude
@@ -134,9 +137,9 @@ precisely so that regression is visible the moment it happens.
 The bge-reranker cross-encoder costs **+2.2 seconds of p95 latency**, roughly
 300× the entire rest of the pipeline. In exchange:
 
-- Without the metadata filter its point estimates are negative — MRR −0.039,
-  rank-1 meeting accuracy −0.146 — and **neither is distinguishable from zero**:
-  95% CI [−0.164, +0.080] (p = 0.54) and [−0.342, +0.049] (p = 0.21) respectively.
+- Without the metadata filter its point estimates are negative — MRR −0.053,
+  rank-1 meeting accuracy −0.171 — and **neither is distinguishable from zero**:
+  95% CI [−0.179, +0.069] (p = 0.43) and [−0.366, +0.024] (p = 0.14) respectively.
 
   This document previously said "actively harmful", which the data does not
   support. The mechanism is still the plausible one — it reorders 30 candidates

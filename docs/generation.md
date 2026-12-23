@@ -16,6 +16,10 @@ retrieval*.
 > Same caveat as everywhere else: the gold set is 56 `draft` rows, human-validated
 > count zero. And the judge column below is worse than provisional — see
 > [§ The judge](#the-judge-and-why-its-numbers-are-not-the-result).
+>
+> This report predates changes to five gold rows: `gold-036` had a wrong reference
+> rate, and `gold-007`, `019`, `029` and `041` were reworded. Its numbers, and the
+> references copied into the judge calibration sheet, still use the old rows.
 
 ---
 

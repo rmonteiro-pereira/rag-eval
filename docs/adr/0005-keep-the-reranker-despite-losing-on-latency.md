@@ -9,11 +9,11 @@ improve retrieval. Measured on this corpus, it mostly does not.
 
 | contrast | ΔMRR | Δ rank-1 meeting | Δ p95 |
 |---|--:|--:|--:|
-| reranker, **without** the metadata filter | **−0.039** | **−0.146** | +2.5 s |
+| reranker, **without** the metadata filter | **−0.053** | **−0.171** | +2.5 s |
 | reranker, **with** the metadata filter | +0.005 | 0.000 | +2.2 s |
 
-Neither reranker contrast is distinguishable from zero: 95% CI [−0.164, +0.080]
-(p = 0.54) without the filter and [−0.103, +0.115] (p = 0.93) with it, from
+Neither reranker contrast is distinguishable from zero: 95% CI [−0.179, +0.069]
+(p = 0.43) without the filter and [−0.103, +0.115] (p = 0.93) with it, from
 `eval/reports/significance.json`. So the honest reading is **"it does not help"**
 rather than "it hurts"; this record said the latter before the intervals existed.
 The mechanism below remains the plausible explanation for the negative point
