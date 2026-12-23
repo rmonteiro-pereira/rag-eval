@@ -94,15 +94,18 @@ the four checks above remain the protocol.
 The set is not a uniform sample; it is weighted towards the failure mode the M1
 baseline is known to have (right topic, wrong meeting):
 
-- **Level collisions.** 13,25%, 11,25% and 10,75% are each reached twice — once
-  by a cut, once by a hike. Only the verb separates them (`gold-042`, `gold-045`,
-  `gold-048`).
+- **Level collisions.** Six levels are each reached twice, once by a cut and once
+  by a hike: 10,75%, 11,25%, 12,25%, 13,25%, 14,25% and 14,75%. The verb or the
+  size of the move separates them (`gold-042`, `gold-043`, `gold-045`, `gold-048`).
 - **Near-duplicate paragraphs.** `gold-028` asks the `gold-004` question one
   meeting earlier; the sentence stem is identical and only the numbers differ.
 - **Adjacent opposite answers.** `gold-038` and `gold-039` are the two halves of
   one 5–4 split vote, same page, same sentence stem.
 - **PDF extraction noise.** `gold-014`, `gold-021`, `gold-033` and `gold-048`
   sit on spans the extractor broke (`deci di u`, `eleva r`, `11, 25%`).
+- **Footnote markers glued to a number.** Every ata prints footnote 2 right after
+  the exchange rate, so the extracted text reads `USD/BRL 4,852` for a rate of
+  4,85 (`gold-036`). Spans keep the literal text; answers carry the real rate.
 - **In-corpus topic, out-of-corpus fact.** `gold-055` asks for an inflation
   target year the atas never state, on a topic they discuss constantly.
 

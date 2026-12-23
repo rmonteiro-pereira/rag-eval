@@ -171,11 +171,11 @@ in **[`docs/REPRODUCE.md`](docs/REPRODUCE.md)**.
 
 ## How much is the test suite worth?
 
-**426 tests pass**, and the mutation score is **74.9%** — of 526 mutants with a covering
+**427 tests pass**, and the mutation score is **74.9%** — of 526 mutants with a covering
 test, 394 were killed and 132 survived, and a further 40 mutants sit in code no
 in-scope test imports at all (69.6% if those count as unkilled).
 
-426 is what `uv run pytest -q -m "not integration"` reports, which is the command CI
+427 is what `uv run pytest -q -m "not integration"` reports, which is the command CI
 runs. It is deliberately not the collected total of 429: the three `integration` tests
 need a live Qdrant, and a figure that moves depending on whether one happens to be
 listening is not a figure worth publishing. `tests/test_published_numbers.py` re-derives
