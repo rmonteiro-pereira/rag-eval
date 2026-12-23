@@ -10,6 +10,7 @@ than a review.
 from __future__ import annotations
 
 import json
+import re
 
 import pytest
 
@@ -159,6 +160,15 @@ class TestCommittedGoldSet:
         known = {d["doc_id"] for d in manifest["documents"]}
         rows = load_gold(DEFAULT_GOLD_PATH, min_status="draft")
         assert {r.source_doc_id for r in rows if r.source_doc_id} <= known
+
+    def test_exchange_rate_answers_do_not_carry_the_footnote_marker(self):
+        # The minutes quote the rate with two decimals and print a footnote
+        # number right after it, so "4,852" in the PDF text means 4,85.
+        rows = load_gold(DEFAULT_GOLD_PATH, min_status="draft")
+        answers = [r.answer for r in rows if "taxa de cambio parte de" in (r.source_span or "")]
+        rates = [rate for answer in answers for rate in re.findall(r"\d+,\d+", answer)]
+        assert rates
+        assert all(re.fullmatch(r"\d+,\d{2}", rate) for rate in rates)
 
     def test_validated_filter_currently_selects_nothing(self):
         # The corollary of the human gate: until Rodrigo validates rows, the
