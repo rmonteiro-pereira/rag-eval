@@ -492,6 +492,11 @@ uv run python -m rag.agent --gate interactive "..."   # confirm each SQL by hand
 
 Needs `_artifacts/ofl_gold.duckdb`, the read-only mart export from the
 Open-Finance-LakeHouse project. It lives outside this repo and is never committed here.
+The export leaves out private marts by default: B3 prices and futures, ANBIMA rates and the central
+bank's secondary-market trades, such as `mart_futures_curve`, `mart_equity_daily` and `mart_yield_curve`.
+The agent reads the schema from the file, so it works without them, and the recorded demo answers from
+Selic, inflation and exchange rate marts. To ask about a private mart, or to regenerate the demo with the
+same schema, run the export with `--include-private` and keep that file on your computer.
 Two tools (`sql_query`, `rag_search`), layered SQL validation, and a risk-classified
 human-in-the-loop gate that refused 6 of 24 statements in the recorded demo.
 
