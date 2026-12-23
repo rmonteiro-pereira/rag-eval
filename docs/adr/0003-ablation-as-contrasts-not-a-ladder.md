@@ -21,7 +21,7 @@ separately, because those are different questions.
 **The cumulative ladder.** Rejected because on this corpus it would have produced
 a false narrative. Two arms are *worse* than arms below them:
 
-- `hybrid+rerank` (MRR 0.342) is worse than `hybrid` (0.381).
+- `hybrid+rerank` (MRR 0.329) is worse than `hybrid` (0.381).
 - `hybrid` (rank-1 correct meeting 0.341) is worse than `bm25` alone (0.927).
 
 A ladder ordered by final score would have shown a clean staircase to 0.741 and

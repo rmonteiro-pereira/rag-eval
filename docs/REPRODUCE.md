@@ -194,6 +194,9 @@ the README adds afterwards.
 
 ## Step 5b — the full seven-arm ablation, regenerated
 
+This transcript predates four reworded gold rows (`gold-007`, `019`, `029`, `041`). The
+current numbers are in `eval/reports/ablation.json`; the headline MRR and hit@5 did not move.
+
 ```console
 $ uv run python -m eval.ablation --out eval/reports/ablation-fresh.json
 

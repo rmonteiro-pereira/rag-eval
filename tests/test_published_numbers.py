@@ -73,17 +73,17 @@ RETRIEVAL = [
     ("dense", ("aggregate", "recall@5"), 0.149),
     ("hybrid+rerank+metadata", ("aggregate", "mrr"), 0.741),
     ("hybrid+rerank+metadata", ("aggregate", "hit_rate@5"), 0.959),
-    ("hybrid+rerank+metadata", ("aggregate", "ndcg@10"), 0.623),
+    ("hybrid+rerank+metadata", ("aggregate", "ndcg@10"), 0.620),
     ("hybrid+rerank+metadata", ("aggregate", "recall@5"), 0.467),
     ("hybrid+rerank+metadata", ("delta_vs_dense", "mrr"), 0.550),
     ("hybrid+rerank+metadata", ("delta_vs_dense", "hit_rate@5"), 0.592),
-    ("hybrid+rerank+metadata", ("delta_vs_dense", "ndcg@10"), 0.462),
+    ("hybrid+rerank+metadata", ("delta_vs_dense", "ndcg@10"), 0.459),
     ("hybrid+rerank+metadata", ("delta_vs_dense", "recall@5"), 0.318),
-    ("bm25", ("aggregate", "mrr"), 0.382),
+    ("bm25", ("aggregate", "mrr"), 0.378),
     ("hybrid", ("aggregate", "mrr"), 0.381),
     ("dense+metadata", ("aggregate", "mrr"), 0.689),
     ("hybrid+metadata", ("aggregate", "mrr"), 0.736),
-    ("hybrid+rerank", ("aggregate", "mrr"), 0.342),
+    ("hybrid+rerank", ("aggregate", "mrr"), 0.329),
 ]
 
 PROBES = [

@@ -170,6 +170,23 @@ class TestCommittedGoldSet:
         assert rates
         assert all(re.fullmatch(r"\d+,\d{2}", rate) for rate in rates)
 
+    @pytest.mark.parametrize(
+        ("row_id", "field", "wording"),
+        [
+            ("gold-007", "answer", "expectativas de inflacao mais distantes da meta"),
+            ("gold-007", "answer", "projecoes de inflacao mais altas"),
+            ("gold-007", "answer", "cenario internacional mais adverso"),
+            ("gold-007", "answer", "atividade economica mais forte"),
+            ("gold-019", "question", "Qual foi o ajuste da Selic"),
+            ("gold-029", "question", "no cenario de referencia"),
+            ("gold-041", "answer", "julgaram apropriado segui-la"),
+        ],
+    )
+    def test_reworded_rows_ask_and_answer_the_whole_point(self, row_id, field, wording):
+        # Each of these rows once had half an answer, or a question its answer missed.
+        rows = {r.id: r for r in load_gold(DEFAULT_GOLD_PATH, min_status="draft")}
+        assert wording in getattr(rows[row_id], field)
+
     def test_validated_filter_currently_selects_nothing(self):
         # The corollary of the human gate: until Rodrigo validates rows, the
         # "number that counts" is deliberately unavailable.

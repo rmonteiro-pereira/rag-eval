@@ -94,12 +94,12 @@ split survives the gold set growing.
 | arm | recall@5 | hit@5 | nDCG@10 | MRR | p95 ms | rank-1 meeting |
 |---|--:|--:|--:|--:|--:|--:|
 | `dense` (M1 baseline) | 0.149 | 0.367 | 0.161 | 0.191 | 7 | 0.098 |
-| `bm25` | 0.217 | 0.592 | 0.271 | 0.382 | 0.5 | 0.927 |
-| `hybrid` | 0.181 | 0.510 | 0.261 | 0.381 | 7 | 0.341 |
-| `hybrid+rerank` | 0.205 | 0.510 | 0.267 | 0.342 | 2553 | 0.195 |
-| `dense+metadata` | 0.472 | 0.878 | 0.603 | 0.689 | 7 | **1.000** |
+| `bm25` | 0.212 | 0.571 | 0.268 | 0.378 | 0.5 | 0.927 |
+| `hybrid` | 0.181 | 0.510 | 0.262 | 0.381 | 7 | 0.341 |
+| `hybrid+rerank` | 0.199 | 0.510 | 0.253 | 0.329 | 2553 | 0.171 |
+| `dense+metadata` | 0.479 | 0.878 | 0.608 | 0.689 | 7 | **1.000** |
 | `hybrid+metadata` | 0.466 | 0.898 | 0.619 | 0.736 | 7 | **1.000** |
-| **`hybrid+rerank+metadata`** | 0.467 | **0.959** | **0.623** | **0.741** | 2217 | **1.000** |
+| **`hybrid+rerank+metadata`** | 0.467 | **0.959** | **0.620** | **0.741** | 2217 | **1.000** |
 
 Seven arms, **not a cumulative ladder** — deliberately, because two of the middle
 rungs are *worse* than a rung below them and a ladder would have hidden that. The
@@ -110,7 +110,7 @@ arms are chosen so meaningful pairs differ in exactly one component:
 | sparse (BM25 fused into dense) | +0.190 | +0.143 | +0.244 | ~0 |
 | **metadata filter**, on `dense` | **+0.498** | **+0.510** | **+0.902** | ~0 |
 | **metadata filter**, on `hybrid` | **+0.355** | **+0.388** | **+0.659** | ~0 |
-| reranker, *without* the filter | **−0.039** | +0.000 | **−0.146** | +2546 |
+| reranker, *without* the filter | **−0.053** | +0.000 | **−0.171** | +2546 |
 | reranker, *with* the filter | +0.005 | +0.061 | +0.000 | +2210 |
 
 **Three findings a leaderboard would have hidden:**
@@ -124,10 +124,10 @@ arms are chosen so meaningful pairs differ in exactly one component:
 2. **The expensive, fashionable component did not pay for itself.** With the
    filter the cross-encoder buys **+0.005 MRR for +2.2 s** — 95% CI
    [−0.103, +0.115], p = 0.93. Nothing, precisely measured. Without the filter
-   its point estimates are negative (MRR −0.039, rank-1 meeting −0.146) and the
+   its point estimates are negative (MRR −0.053, rank-1 meeting −0.171) and the
    mechanism is plausible — it reorders by semantic fit, which is exactly the
    signal that cannot tell two Copom meetings apart — but **both intervals
-   include zero** (p = 0.54, p = 0.21), so "it does not help" is the claim the
+   include zero** (p = 0.43, p = 0.14), so "it does not help" is the claim the
    data supports and "it is harmful" is not. An earlier version of this document
    said the latter; `eval/significance.py` is what corrected it.
    **In a system with a latency budget it would be cut.** It survives in the

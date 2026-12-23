@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "label": "dense",
-  "generated_at": "2026-07-31T02:04:50+00:00",
+  "generated_at": "2026-12-23T05:22:29+00:00",
   "config": {
     "retriever": "dense",
     "retriever_detail": {
@@ -43,18 +43,18 @@
     "n_skipped": 0
   },
   "aggregate": {
-    "recall@1": 0.052721088435374146,
-    "recall@3": 0.08503401360544216,
-    "recall@5": 0.14863945578231294,
-    "recall@10": 0.19370748299319726,
+    "recall@1": 0.05272108843537415,
+    "recall@3": 0.08503401360544219,
+    "recall@5": 0.1486394557823129,
+    "recall@10": 0.1937074829931973,
     "hit_rate@1": 0.08163265306122448,
     "hit_rate@3": 0.20408163265306123,
     "hit_rate@5": 0.3673469387755102,
     "hit_rate@10": 0.5306122448979592,
     "ndcg@1": 0.07142857142857142,
-    "ndcg@3": 0.09830211117796939,
-    "ndcg@5": 0.1376665919355203,
-    "ndcg@10": 0.16088060188371567,
+    "ndcg@3": 0.0972088874920428,
+    "ndcg@5": 0.13680428434512026,
+    "ndcg@10": 0.16098168118311665,
     "mrr": 0.19138321995464855,
     "n_queries": 49
   },
@@ -151,7 +151,7 @@
       "ndcg@1": 0.0,
       "ndcg@3": 0.0,
       "ndcg@5": 0.0,
-      "ndcg@10": 0.05649043773621708,
+      "ndcg@10": 0.10369639533646702,
       "mrr": 0.125,
       "n_queries": 1
     },
@@ -229,9 +229,9 @@
       "hit_rate@5": 1.0,
       "hit_rate@10": 1.0,
       "ndcg@1": 0.0,
-      "ndcg@3": 0.31939394323979897,
-      "ndcg@5": 0.2807721888661444,
-      "ndcg@10": 0.2807721888661444,
+      "ndcg@3": 0.26582598262939583,
+      "ndcg@5": 0.2385191169365424,
+      "ndcg@10": 0.2385191169365424,
       "mrr": 0.3333333333333333,
       "n_queries": 1
     },
@@ -287,7 +287,7 @@
       "recall@1": 0.0,
       "recall@3": 0.019230769230769232,
       "recall@5": 0.14102564102564102,
-      "recall@10": 0.17948717948717946,
+      "recall@10": 0.1794871794871795,
       "hit_rate@1": 0.0,
       "hit_rate@3": 0.07692307692307693,
       "hit_rate@5": 0.38461538461538464,
@@ -327,7 +327,7 @@
       "ndcg@1": 0.0,
       "ndcg@3": 0.0,
       "ndcg@5": 0.10329657448100535,
-      "ndcg@10": 0.14758345646376414,
+      "ndcg@10": 0.14758345646376417,
       "mrr": 0.13125,
       "n_queries": 4
     },
@@ -377,24 +377,24 @@
       "ndcg@1": 0.0,
       "ndcg@3": 0.0,
       "ndcg@5": 0.08131309280297584,
-      "ndcg@10": 0.12973682837794648,
-      "mrr": 0.10396825396825397,
+      "ndcg@10": 0.12973682837794645,
+      "mrr": 0.10396825396825396,
       "n_queries": 7
     },
     "hard": {
       "recall@1": 0.125,
       "recall@3": 0.17708333333333334,
       "recall@5": 0.21354166666666666,
-      "recall@10": 0.26822916666666663,
+      "recall@10": 0.2682291666666667,
       "hit_rate@1": 0.125,
       "hit_rate@3": 0.3125,
       "hit_rate@5": 0.375,
       "hit_rate@10": 0.5625,
       "ndcg@1": 0.125,
-      "ndcg@3": 0.17751893927375628,
-      "ndcg@5": 0.20171321410358456,
-      "ndcg@10": 0.22718754665300855,
-      "mrr": 0.23489583333333336,
+      "ndcg@3": 0.17417094173560607,
+      "ndcg@5": 0.19907239710798447,
+      "ndcg@10": 0.2274971020074241,
+      "mrr": 0.23489583333333333,
       "n_queries": 16
     },
     "medium": {
@@ -408,7 +408,7 @@
       "hit_rate@10": 0.5,
       "ndcg@1": 0.057692307692307696,
       "ndcg@3": 0.07601924689770767,
-      "ndcg@5": 0.11342538190624273,
+      "ndcg@5": 0.11342538190624271,
       "ndcg@10": 0.1284611902772425,
       "mrr": 0.18814102564102564,
       "n_queries": 26
@@ -667,9 +667,9 @@
           "doc_id": "2025-01-29-268ª-reunião-28-29-janeiro-2025",
           "page": 6,
           "chunk_index": 19,
-          "score": 0.672405,
+          "score": 0.672404,
           "signals": {
-            "dense": 0.672405
+            "dense": 0.672404
           },
           "gain": 0
         },
@@ -711,9 +711,9 @@
           "doc_id": "2022-12-07-251ª-reunião-6-7-dezembro-2022",
           "page": 6,
           "chunk_index": 18,
-          "score": 0.650699,
+          "score": 0.650698,
           "signals": {
-            "dense": 0.650699
+            "dense": 0.650698
           },
           "gain": 0
         },
@@ -733,9 +733,9 @@
           "doc_id": "2024-01-31-260ª-reunião-30-31-janeiro-2024",
           "page": 6,
           "chunk_index": 18,
-          "score": 0.643883,
+          "score": 0.643882,
           "signals": {
-            "dense": 0.643883
+            "dense": 0.643882
           },
           "gain": 0
         }
@@ -842,9 +842,9 @@
           "doc_id": "2025-05-07-270ª-reunião-6-7-maio-2025",
           "page": 7,
           "chunk_index": 22,
-          "score": 0.595172,
+          "score": 0.595171,
           "signals": {
-            "dense": 0.595172
+            "dense": 0.595171
           },
           "gain": 0
         },
@@ -940,9 +940,9 @@
           "doc_id": "2024-07-31-264ª-reunião-30-31-julho-2024",
           "page": 3,
           "chunk_index": 5,
-          "score": 0.643285,
+          "score": 0.643286,
           "signals": {
-            "dense": 0.643285
+            "dense": 0.643286
           },
           "gain": 0
         },
@@ -995,9 +995,9 @@
           "doc_id": "2023-06-21-255ª-reunião-20-21-junho-2023",
           "page": 3,
           "chunk_index": 6,
-          "score": 0.632699,
+          "score": 0.6327,
           "signals": {
-            "dense": 0.632699
+            "dense": 0.6327
           },
           "gain": 0
         },
@@ -1082,9 +1082,9 @@
           "doc_id": "2025-05-07-270ª-reunião-6-7-maio-2025",
           "page": 7,
           "chunk_index": 22,
-          "score": 0.617366,
+          "score": 0.617365,
           "signals": {
-            "dense": 0.617366
+            "dense": 0.617365
           },
           "gain": 0
         },
@@ -1115,9 +1115,9 @@
           "doc_id": "2026-06-17-279ª-reunião-16-17-junho-2026",
           "page": 6,
           "chunk_index": 17,
-          "score": 0.600045,
+          "score": 0.600044,
           "signals": {
-            "dense": 0.600045
+            "dense": 0.600044
           },
           "gain": 1
         },
@@ -1235,9 +1235,9 @@
           "doc_id": "2024-06-19-263ª-reunião-18-19-junho-2024",
           "page": 3,
           "chunk_index": 5,
-          "score": 0.693902,
+          "score": 0.693901,
           "signals": {
-            "dense": 0.693902
+            "dense": 0.693901
           },
           "gain": 0
         },
@@ -1301,9 +1301,9 @@
           "doc_id": "2023-06-21-255ª-reunião-20-21-junho-2023",
           "page": 3,
           "chunk_index": 6,
-          "score": 0.668936,
+          "score": 0.668937,
           "signals": {
-            "dense": 0.668936
+            "dense": 0.668937
           },
           "gain": 0
         }
@@ -1332,7 +1332,7 @@
         "ndcg@1": 0.0,
         "ndcg@3": 0.0,
         "ndcg@5": 0.0,
-        "ndcg@10": 0.05649043773621708,
+        "ndcg@10": 0.10369639533646702,
         "mrr": 0.125,
         "first_relevant_rank": 8,
         "n_relevant_total": 8,
@@ -1425,7 +1425,7 @@
           "signals": {
             "dense": 0.568514
           },
-          "gain": 1
+          "gain": 2
         },
         {
           "rank": 9,
@@ -1530,9 +1530,9 @@
           "doc_id": "2023-03-22-253ª-reunião-21-22-março-2023",
           "page": 4,
           "chunk_index": 8,
-          "score": 0.659757,
+          "score": 0.659758,
           "signals": {
-            "dense": 0.659757
+            "dense": 0.659758
           },
           "gain": 0
         },
@@ -1574,9 +1574,9 @@
           "doc_id": "2024-01-31-260ª-reunião-30-31-janeiro-2024",
           "page": 6,
           "chunk_index": 18,
-          "score": 0.648316,
+          "score": 0.648317,
           "signals": {
-            "dense": 0.648316
+            "dense": 0.648317
           },
           "gain": 0
         },
@@ -1628,9 +1628,9 @@
           "doc_id": "2025-01-29-268ª-reunião-28-29-janeiro-2025",
           "page": 6,
           "chunk_index": 19,
-          "score": 0.712722,
+          "score": 0.712721,
           "signals": {
-            "dense": 0.712722
+            "dense": 0.712721
           },
           "gain": 0
         },
@@ -1847,9 +1847,9 @@
           "doc_id": "2026-06-17-279ª-reunião-16-17-junho-2026",
           "page": 5,
           "chunk_index": 15,
-          "score": 0.61146,
+          "score": 0.611459,
           "signals": {
-            "dense": 0.61146
+            "dense": 0.611459
           },
           "gain": 0
         },
@@ -1989,9 +1989,9 @@
           "doc_id": "2023-09-20-257ª-reunião-19-20-setembro-2023",
           "page": 7,
           "chunk_index": 23,
-          "score": 0.54919,
+          "score": 0.549191,
           "signals": {
-            "dense": 0.54919
+            "dense": 0.549191
           },
           "gain": 0
         },
@@ -2054,9 +2054,9 @@
           "doc_id": "2023-12-13-259ª-reunião-12-13-dezembro-2023",
           "page": 6,
           "chunk_index": 17,
-          "score": 0.652548,
+          "score": 0.652549,
           "signals": {
-            "dense": 0.652548
+            "dense": 0.652549
           },
           "gain": 0
         },
@@ -2109,9 +2109,9 @@
           "doc_id": "2024-01-31-260ª-reunião-30-31-janeiro-2024",
           "page": 6,
           "chunk_index": 16,
-          "score": 0.628077,
+          "score": 0.628076,
           "signals": {
-            "dense": 0.628077
+            "dense": 0.628076
           },
           "gain": 0
         },
@@ -2251,9 +2251,9 @@
           "doc_id": "2022-12-07-251ª-reunião-6-7-dezembro-2022",
           "page": 6,
           "chunk_index": 18,
-          "score": 0.624094,
+          "score": 0.624095,
           "signals": {
-            "dense": 0.624094
+            "dense": 0.624095
           },
           "gain": 0
         },
@@ -2273,9 +2273,9 @@
           "doc_id": "2023-05-03-254ª-reunião-2-3-maio-2023",
           "page": 7,
           "chunk_index": 21,
-          "score": 0.61773,
+          "score": 0.617729,
           "signals": {
-            "dense": 0.61773
+            "dense": 0.617729
           },
           "gain": 0
         },
@@ -2349,9 +2349,9 @@
           "doc_id": "2024-12-11-267ª-reunião-10-11-dezembro-2024",
           "page": 6,
           "chunk_index": 17,
-          "score": 0.621408,
+          "score": 0.621407,
           "signals": {
-            "dense": 0.621408
+            "dense": 0.621407
           },
           "gain": 0
         },
@@ -2579,9 +2579,9 @@
           "doc_id": "2026-06-17-279ª-reunião-16-17-junho-2026",
           "page": 5,
           "chunk_index": 15,
-          "score": 0.579214,
+          "score": 0.579215,
           "signals": {
-            "dense": 0.579214
+            "dense": 0.579215
           },
           "gain": 0
         }
@@ -2655,9 +2655,9 @@
           "doc_id": "2023-12-13-259ª-reunião-12-13-dezembro-2023",
           "page": 6,
           "chunk_index": 17,
-          "score": 0.542396,
+          "score": 0.542397,
           "signals": {
-            "dense": 0.542396
+            "dense": 0.542397
           },
           "gain": 0
         },
@@ -2797,9 +2797,9 @@
           "doc_id": "2024-11-06-266ª-reunião-5-6-novembro-2024",
           "page": 5,
           "chunk_index": 15,
-          "score": 0.570602,
+          "score": 0.570603,
           "signals": {
-            "dense": 0.570602
+            "dense": 0.570603
           },
           "gain": 0
         },
@@ -2873,7 +2873,7 @@
     },
     {
       "id": "gold-019",
-      "question": "Como o Copom justificou a magnitude do ajuste da Selic na reuniao de dezembro de 2024?",
+      "question": "Qual foi o ajuste da Selic decidido na reuniao de dezembro de 2024?",
       "capability": "single-hop lookup, non-standard phrasing",
       "difficulty": "medium",
       "answer_type": "extractive",
@@ -2906,75 +2906,75 @@
           "doc_id": "2024-12-11-267ª-reunião-10-11-dezembro-2024",
           "page": 6,
           "chunk_index": 17,
-          "score": 0.706814,
+          "score": 0.647514,
           "signals": {
-            "dense": 0.706814
+            "dense": 0.647514
           },
           "gain": 1
         },
         {
           "rank": 2,
-          "doc_id": "2025-01-29-268ª-reunião-28-29-janeiro-2025",
+          "doc_id": "2024-07-31-264ª-reunião-30-31-julho-2024",
           "page": 6,
-          "chunk_index": 19,
-          "score": 0.670564,
+          "chunk_index": 16,
+          "score": 0.616016,
           "signals": {
-            "dense": 0.670564
+            "dense": 0.616016
           },
           "gain": 0
         },
         {
           "rank": 3,
-          "doc_id": "2024-07-31-264ª-reunião-30-31-julho-2024",
+          "doc_id": "2025-01-29-268ª-reunião-28-29-janeiro-2025",
           "page": 6,
-          "chunk_index": 16,
-          "score": 0.656517,
+          "chunk_index": 19,
+          "score": 0.592856,
           "signals": {
-            "dense": 0.656517
+            "dense": 0.592856
           },
           "gain": 0
         },
         {
           "rank": 4,
-          "doc_id": "2024-01-31-260ª-reunião-30-31-janeiro-2024",
+          "doc_id": "2023-09-20-257ª-reunião-19-20-setembro-2023",
           "page": 6,
-          "chunk_index": 16,
-          "score": 0.646792,
+          "chunk_index": 21,
+          "score": 0.590184,
           "signals": {
-            "dense": 0.646792
+            "dense": 0.590184
           },
           "gain": 0
         },
         {
           "rank": 5,
-          "doc_id": "2023-11-01-258ª-reunião-31-outubro-1-novembro-2023",
-          "page": 7,
-          "chunk_index": 22,
-          "score": 0.63801,
+          "doc_id": "2023-08-02-256ª-reunião-1-2-agosto-2023",
+          "page": 6,
+          "chunk_index": 20,
+          "score": 0.588014,
           "signals": {
-            "dense": 0.63801
+            "dense": 0.588014
           },
           "gain": 0
         },
         {
           "rank": 6,
-          "doc_id": "2023-12-13-259ª-reunião-12-13-dezembro-2023",
+          "doc_id": "2024-01-31-260ª-reunião-30-31-janeiro-2024",
           "page": 6,
           "chunk_index": 16,
-          "score": 0.637057,
+          "score": 0.586201,
           "signals": {
-            "dense": 0.637057
+            "dense": 0.586201
           },
           "gain": 0
         },
         {
           "rank": 7,
-          "doc_id": "2023-05-03-254ª-reunião-2-3-maio-2023",
+          "doc_id": "2023-11-01-258ª-reunião-31-outubro-1-novembro-2023",
           "page": 7,
-          "chunk_index": 21,
-          "score": 0.636965,
+          "chunk_index": 22,
+          "score": 0.581068,
           "signals": {
-            "dense": 0.636965
+            "dense": 0.581068
           },
           "gain": 0
         },
@@ -2983,31 +2983,31 @@
           "doc_id": "2023-09-20-257ª-reunião-19-20-setembro-2023",
           "page": 7,
           "chunk_index": 23,
-          "score": 0.636812,
+          "score": 0.57925,
           "signals": {
-            "dense": 0.636812
+            "dense": 0.57925
           },
           "gain": 0
         },
         {
           "rank": 9,
-          "doc_id": "2023-12-13-259ª-reunião-12-13-dezembro-2023",
-          "page": 6,
-          "chunk_index": 17,
-          "score": 0.633642,
+          "doc_id": "2024-07-31-264ª-reunião-30-31-julho-2024",
+          "page": 3,
+          "chunk_index": 7,
+          "score": 0.575222,
           "signals": {
-            "dense": 0.633642
+            "dense": 0.575222
           },
           "gain": 0
         },
         {
           "rank": 10,
-          "doc_id": "2024-01-31-260ª-reunião-30-31-janeiro-2024",
-          "page": 6,
-          "chunk_index": 18,
-          "score": 0.63343,
+          "doc_id": "2023-08-02-256ª-reunião-1-2-agosto-2023",
+          "page": 7,
+          "chunk_index": 25,
+          "score": 0.56801,
           "signals": {
-            "dense": 0.63343
+            "dense": 0.56801
           },
           "gain": 0
         }
@@ -3125,9 +3125,9 @@
           "doc_id": "2024-03-20-261ª-reunião-19-20-março-2024",
           "page": 7,
           "chunk_index": 24,
-          "score": 0.63684,
+          "score": 0.636841,
           "signals": {
-            "dense": 0.63684
+            "dense": 0.636841
           },
           "gain": 0
         },
@@ -3190,9 +3190,9 @@
           "doc_id": "2025-01-29-268ª-reunião-28-29-janeiro-2025",
           "page": 6,
           "chunk_index": 19,
-          "score": 0.681174,
+          "score": 0.681173,
           "signals": {
-            "dense": 0.681174
+            "dense": 0.681173
           },
           "gain": 0
         },
@@ -3387,9 +3387,9 @@
           "doc_id": "2025-01-29-268ª-reunião-28-29-janeiro-2025",
           "page": 6,
           "chunk_index": 19,
-          "score": 0.63077,
+          "score": 0.630769,
           "signals": {
-            "dense": 0.63077
+            "dense": 0.630769
           },
           "gain": 0
         },
@@ -3562,9 +3562,9 @@
           "doc_id": "2023-09-20-257ª-reunião-19-20-setembro-2023",
           "page": 3,
           "chunk_index": 6,
-          "score": 0.659091,
+          "score": 0.65909,
           "signals": {
-            "dense": 0.659091
+            "dense": 0.65909
           },
           "gain": 0
         },
@@ -3616,9 +3616,9 @@
           "doc_id": "2024-11-06-266ª-reunião-5-6-novembro-2024",
           "page": 3,
           "chunk_index": 5,
-          "score": 0.697891,
+          "score": 0.69789,
           "signals": {
-            "dense": 0.697891
+            "dense": 0.69789
           },
           "gain": 0
         },
@@ -3660,9 +3660,9 @@
           "doc_id": "2024-06-19-263ª-reunião-18-19-junho-2024",
           "page": 3,
           "chunk_index": 5,
-          "score": 0.686492,
+          "score": 0.686491,
           "signals": {
-            "dense": 0.686492
+            "dense": 0.686491
           },
           "gain": 0
         },
@@ -3693,9 +3693,9 @@
           "doc_id": "2023-05-03-254ª-reunião-2-3-maio-2023",
           "page": 3,
           "chunk_index": 6,
-          "score": 0.674918,
+          "score": 0.674917,
           "signals": {
-            "dense": 0.674918
+            "dense": 0.674917
           },
           "gain": 0
         },
@@ -3758,9 +3758,9 @@
           "doc_id": "2024-11-06-266ª-reunião-5-6-novembro-2024",
           "page": 3,
           "chunk_index": 5,
-          "score": 0.66856,
+          "score": 0.668559,
           "signals": {
-            "dense": 0.66856
+            "dense": 0.668559
           },
           "gain": 0
         },
@@ -3791,9 +3791,9 @@
           "doc_id": "2024-05-08-262ª-reunião-7-8-maio-2024",
           "page": 3,
           "chunk_index": 5,
-          "score": 0.657729,
+          "score": 0.657728,
           "signals": {
-            "dense": 0.657729
+            "dense": 0.657728
           },
           "gain": 0
         },
@@ -3802,9 +3802,9 @@
           "doc_id": "2023-06-21-255ª-reunião-20-21-junho-2023",
           "page": 3,
           "chunk_index": 6,
-          "score": 0.653373,
+          "score": 0.653372,
           "signals": {
-            "dense": 0.653373
+            "dense": 0.653372
           },
           "gain": 0
         },
@@ -3846,9 +3846,9 @@
           "doc_id": "2023-05-03-254ª-reunião-2-3-maio-2023",
           "page": 3,
           "chunk_index": 6,
-          "score": 0.638236,
+          "score": 0.638235,
           "signals": {
-            "dense": 0.638236
+            "dense": 0.638235
           },
           "gain": 0
         },
@@ -3922,9 +3922,9 @@
           "doc_id": "2024-06-19-263ª-reunião-18-19-junho-2024",
           "page": 3,
           "chunk_index": 5,
-          "score": 0.660706,
+          "score": 0.660705,
           "signals": {
-            "dense": 0.660706
+            "dense": 0.660705
           },
           "gain": 0
         },
@@ -3977,9 +3977,9 @@
           "doc_id": "2023-06-21-255ª-reunião-20-21-junho-2023",
           "page": 3,
           "chunk_index": 6,
-          "score": 0.643446,
+          "score": 0.643447,
           "signals": {
-            "dense": 0.643446
+            "dense": 0.643447
           },
           "gain": 0
         },
@@ -4141,9 +4141,9 @@
           "doc_id": "2024-01-31-260ª-reunião-30-31-janeiro-2024",
           "page": 3,
           "chunk_index": 5,
-          "score": 0.626334,
+          "score": 0.626333,
           "signals": {
-            "dense": 0.626334
+            "dense": 0.626333
           },
           "gain": 0
         }
@@ -4272,9 +4272,9 @@
           "doc_id": "2023-06-21-255ª-reunião-20-21-junho-2023",
           "page": 3,
           "chunk_index": 6,
-          "score": 0.613731,
+          "score": 0.613732,
           "signals": {
-            "dense": 0.613731
+            "dense": 0.613732
           },
           "gain": 0
         },
@@ -4293,7 +4293,7 @@
     },
     {
       "id": "gold-029",
-      "question": "Na ata de fevereiro de 2023, quais eram as projecoes de inflacao do Copom para 2023 e 2024?",
+      "question": "Na ata de fevereiro de 2023, quais eram as projecoes de inflacao do Copom para 2023 e 2024 no cenario de referencia?",
       "capability": "conditional lookup (scenario-qualified)",
       "difficulty": "medium",
       "answer_type": "extractive",
@@ -4326,9 +4326,9 @@
           "doc_id": "2023-02-01-252ª-reunião-31-janeiro-1-fevereiro-2023",
           "page": 3,
           "chunk_index": 7,
-          "score": 0.767314,
+          "score": 0.748905,
           "signals": {
-            "dense": 0.767314
+            "dense": 0.748905
           },
           "gain": 2
         },
@@ -4337,20 +4337,20 @@
           "doc_id": "2023-03-22-253ª-reunião-21-22-março-2023",
           "page": 4,
           "chunk_index": 8,
-          "score": 0.745512,
+          "score": 0.729672,
           "signals": {
-            "dense": 0.745512
+            "dense": 0.729672
           },
           "gain": 0
         },
         {
           "rank": 3,
-          "doc_id": "2023-12-13-259ª-reunião-12-13-dezembro-2023",
+          "doc_id": "2024-07-31-264ª-reunião-30-31-julho-2024",
           "page": 3,
           "chunk_index": 6,
-          "score": 0.698322,
+          "score": 0.702109,
           "signals": {
-            "dense": 0.698322
+            "dense": 0.702109
           },
           "gain": 0
         },
@@ -4359,75 +4359,75 @@
           "doc_id": "2023-11-01-258ª-reunião-31-outubro-1-novembro-2023",
           "page": 3,
           "chunk_index": 6,
-          "score": 0.697763,
+          "score": 0.691486,
           "signals": {
-            "dense": 0.697763
+            "dense": 0.691486
           },
           "gain": 0
         },
         {
           "rank": 5,
-          "doc_id": "2022-10-26-250ª-reunião-25-26-outubro-2022",
+          "doc_id": "2022-12-07-251ª-reunião-6-7-dezembro-2022",
           "page": 3,
           "chunk_index": 7,
-          "score": 0.692228,
+          "score": 0.690322,
           "signals": {
-            "dense": 0.692228
+            "dense": 0.690322
           },
           "gain": 0
         },
         {
           "rank": 6,
-          "doc_id": "2022-12-07-251ª-reunião-6-7-dezembro-2022",
+          "doc_id": "2023-12-13-259ª-reunião-12-13-dezembro-2023",
           "page": 3,
-          "chunk_index": 7,
-          "score": 0.69125,
+          "chunk_index": 6,
+          "score": 0.687059,
           "signals": {
-            "dense": 0.69125
+            "dense": 0.687059
           },
           "gain": 0
         },
         {
           "rank": 7,
-          "doc_id": "2022-12-07-251ª-reunião-6-7-dezembro-2022",
-          "page": 6,
-          "chunk_index": 16,
-          "score": 0.686311,
+          "doc_id": "2022-10-26-250ª-reunião-25-26-outubro-2022",
+          "page": 3,
+          "chunk_index": 7,
+          "score": 0.685933,
           "signals": {
-            "dense": 0.686311
+            "dense": 0.685933
           },
           "gain": 0
         },
         {
           "rank": 8,
-          "doc_id": "2024-07-31-264ª-reunião-30-31-julho-2024",
+          "doc_id": "2023-03-22-253ª-reunião-21-22-março-2023",
           "page": 3,
-          "chunk_index": 6,
-          "score": 0.677594,
+          "chunk_index": 7,
+          "score": 0.679084,
           "signals": {
-            "dense": 0.677594
+            "dense": 0.679084
           },
           "gain": 0
         },
         {
           "rank": 9,
-          "doc_id": "2023-02-01-252ª-reunião-31-janeiro-1-fevereiro-2023",
-          "page": 4,
-          "chunk_index": 8,
-          "score": 0.675309,
+          "doc_id": "2022-12-07-251ª-reunião-6-7-dezembro-2022",
+          "page": 6,
+          "chunk_index": 16,
+          "score": 0.678668,
           "signals": {
-            "dense": 0.675309
+            "dense": 0.678668
           },
           "gain": 0
         },
         {
           "rank": 10,
-          "doc_id": "2023-03-22-253ª-reunião-21-22-março-2023",
+          "doc_id": "2023-06-21-255ª-reunião-20-21-junho-2023",
           "page": 3,
-          "chunk_index": 7,
-          "score": 0.669114,
+          "chunk_index": 6,
+          "score": 0.675113,
           "signals": {
-            "dense": 0.669114
+            "dense": 0.675113
           },
           "gain": 0
         }
@@ -4490,9 +4490,9 @@
           "doc_id": "2023-11-01-258ª-reunião-31-outubro-1-novembro-2023",
           "page": 3,
           "chunk_index": 6,
-          "score": 0.695376,
+          "score": 0.695377,
           "signals": {
-            "dense": 0.695376
+            "dense": 0.695377
           },
           "gain": 0
         },
@@ -4610,9 +4610,9 @@
           "doc_id": "2023-02-01-252ª-reunião-31-janeiro-1-fevereiro-2023",
           "page": 3,
           "chunk_index": 7,
-          "score": 0.766189,
+          "score": 0.766188,
           "signals": {
-            "dense": 0.766189
+            "dense": 0.766188
           },
           "gain": 0
         },
@@ -4632,9 +4632,9 @@
           "doc_id": "2023-12-13-259ª-reunião-12-13-dezembro-2023",
           "page": 3,
           "chunk_index": 6,
-          "score": 0.706935,
+          "score": 0.706936,
           "signals": {
-            "dense": 0.706935
+            "dense": 0.706936
           },
           "gain": 0
         },
@@ -4665,9 +4665,9 @@
           "doc_id": "2022-10-26-250ª-reunião-25-26-outubro-2022",
           "page": 3,
           "chunk_index": 7,
-          "score": 0.695669,
+          "score": 0.695668,
           "signals": {
-            "dense": 0.695669
+            "dense": 0.695668
           },
           "gain": 0
         },
@@ -4709,9 +4709,9 @@
           "doc_id": "2022-12-07-251ª-reunião-6-7-dezembro-2022",
           "page": 5,
           "chunk_index": 15,
-          "score": 0.671273,
+          "score": 0.671272,
           "signals": {
-            "dense": 0.671273
+            "dense": 0.671272
           },
           "gain": 0
         }
@@ -4774,9 +4774,9 @@
           "doc_id": "2023-12-13-259ª-reunião-12-13-dezembro-2023",
           "page": 3,
           "chunk_index": 6,
-          "score": 0.674588,
+          "score": 0.674589,
           "signals": {
-            "dense": 0.674588
+            "dense": 0.674589
           },
           "gain": 0
         },
@@ -4796,9 +4796,9 @@
           "doc_id": "2023-11-01-258ª-reunião-31-outubro-1-novembro-2023",
           "page": 3,
           "chunk_index": 6,
-          "score": 0.673587,
+          "score": 0.673588,
           "signals": {
-            "dense": 0.673587
+            "dense": 0.673588
           },
           "gain": 0
         },
@@ -4851,9 +4851,9 @@
           "doc_id": "2022-10-26-250ª-reunião-25-26-outubro-2022",
           "page": 4,
           "chunk_index": 8,
-          "score": 0.654392,
+          "score": 0.654391,
           "signals": {
-            "dense": 0.654392
+            "dense": 0.654391
           },
           "gain": 0
         }
@@ -5255,9 +5255,9 @@
           "doc_id": "2023-05-03-254ª-reunião-2-3-maio-2023",
           "page": 3,
           "chunk_index": 7,
-          "score": 0.487082,
+          "score": 0.487083,
           "signals": {
-            "dense": 0.487082
+            "dense": 0.487083
           },
           "gain": 0
         },
@@ -5397,9 +5397,9 @@
           "doc_id": "2023-06-21-255ª-reunião-20-21-junho-2023",
           "page": 3,
           "chunk_index": 6,
-          "score": 0.530867,
+          "score": 0.530866,
           "signals": {
-            "dense": 0.530867
+            "dense": 0.530866
           },
           "gain": 2
         },
@@ -5408,9 +5408,9 @@
           "doc_id": "2025-03-19-269ª-reunião-18-19-março-2025",
           "page": 5,
           "chunk_index": 14,
-          "score": 0.52956,
+          "score": 0.529561,
           "signals": {
-            "dense": 0.52956
+            "dense": 0.529561
           },
           "gain": 0
         },
@@ -5484,9 +5484,9 @@
           "doc_id": "2026-06-17-279ª-reunião-16-17-junho-2026",
           "page": 1,
           "chunk_index": 0,
-          "score": 0.480065,
+          "score": 0.480066,
           "signals": {
-            "dense": 0.480065
+            "dense": 0.480066
           },
           "gain": 0
         },
@@ -5550,9 +5550,9 @@
           "doc_id": "2025-03-19-269ª-reunião-18-19-março-2025",
           "page": 5,
           "chunk_index": 14,
-          "score": 0.457166,
+          "score": 0.457167,
           "signals": {
-            "dense": 0.457166
+            "dense": 0.457167
           },
           "gain": 0
         },
@@ -5659,9 +5659,9 @@
           "doc_id": "2023-11-01-258ª-reunião-31-outubro-1-novembro-2023",
           "page": 7,
           "chunk_index": 21,
-          "score": 0.567344,
+          "score": 0.567345,
           "signals": {
-            "dense": 0.567344
+            "dense": 0.567345
           },
           "gain": 0
         },
@@ -5921,9 +5921,9 @@
           "doc_id": "2023-11-01-258ª-reunião-31-outubro-1-novembro-2023",
           "page": 2,
           "chunk_index": 1,
-          "score": 0.553275,
+          "score": 0.553274,
           "signals": {
-            "dense": 0.553275
+            "dense": 0.553274
           },
           "gain": 0
         },
@@ -6016,9 +6016,9 @@
         "hit_rate@5": 1.0,
         "hit_rate@10": 1.0,
         "ndcg@1": 0.0,
-        "ndcg@3": 0.31939394323979897,
-        "ndcg@5": 0.2807721888661444,
-        "ndcg@10": 0.2807721888661444,
+        "ndcg@3": 0.26582598262939583,
+        "ndcg@5": 0.2385191169365424,
+        "ndcg@10": 0.2385191169365424,
         "mrr": 0.3333333333333333,
         "first_relevant_rank": 3,
         "n_relevant_total": 4,
@@ -6063,9 +6063,9 @@
           "doc_id": "2023-11-01-258ª-reunião-31-outubro-1-novembro-2023",
           "page": 7,
           "chunk_index": 21,
-          "score": 0.560874,
+          "score": 0.560875,
           "signals": {
-            "dense": 0.560874
+            "dense": 0.560875
           },
           "gain": 0
         },
@@ -6107,9 +6107,9 @@
           "doc_id": "2023-11-01-258ª-reunião-31-outubro-1-novembro-2023",
           "page": 7,
           "chunk_index": 23,
-          "score": 0.553301,
+          "score": 0.553302,
           "signals": {
-            "dense": 0.553301
+            "dense": 0.553302
           },
           "gain": 0
         },
@@ -6183,9 +6183,9 @@
           "doc_id": "2023-11-01-258ª-reunião-31-outubro-1-novembro-2023",
           "page": 7,
           "chunk_index": 22,
-          "score": 0.647832,
+          "score": 0.647833,
           "signals": {
-            "dense": 0.647832
+            "dense": 0.647833
           },
           "gain": 0
         },
@@ -6238,9 +6238,9 @@
           "doc_id": "2025-01-29-268ª-reunião-28-29-janeiro-2025",
           "page": 6,
           "chunk_index": 19,
-          "score": 0.634336,
+          "score": 0.634335,
           "signals": {
-            "dense": 0.634336
+            "dense": 0.634335
           },
           "gain": 0
         },
@@ -6380,9 +6380,9 @@
           "doc_id": "2023-11-01-258ª-reunião-31-outubro-1-novembro-2023",
           "page": 7,
           "chunk_index": 22,
-          "score": 0.652556,
+          "score": 0.652557,
           "signals": {
-            "dense": 0.652556
+            "dense": 0.652557
           },
           "gain": 0
         },
@@ -6511,9 +6511,9 @@
           "doc_id": "2026-06-17-279ª-reunião-16-17-junho-2026",
           "page": 6,
           "chunk_index": 17,
-          "score": 0.580616,
+          "score": 0.580615,
           "signals": {
-            "dense": 0.580616
+            "dense": 0.580615
           },
           "gain": 0
         },
@@ -6544,9 +6544,9 @@
           "doc_id": "2026-01-28-276ª-reunião-27-28-janeiro-2026",
           "page": 4,
           "chunk_index": 11,
-          "score": 0.577989,
+          "score": 0.577988,
           "signals": {
-            "dense": 0.577989
+            "dense": 0.577988
           },
           "gain": 0
         },
@@ -6609,9 +6609,9 @@
           "doc_id": "2025-01-29-268ª-reunião-28-29-janeiro-2025",
           "page": 6,
           "chunk_index": 19,
-          "score": 0.677137,
+          "score": 0.677136,
           "signals": {
-            "dense": 0.677137
+            "dense": 0.677136
           },
           "gain": 0
         },
@@ -6620,9 +6620,9 @@
           "doc_id": "2024-07-31-264ª-reunião-30-31-julho-2024",
           "page": 6,
           "chunk_index": 16,
-          "score": 0.666105,
+          "score": 0.666106,
           "signals": {
-            "dense": 0.666105
+            "dense": 0.666106
           },
           "gain": 0
         },
@@ -6653,9 +6653,9 @@
           "doc_id": "2022-10-26-250ª-reunião-25-26-outubro-2022",
           "page": 6,
           "chunk_index": 16,
-          "score": 0.612954,
+          "score": 0.612955,
           "signals": {
-            "dense": 0.612954
+            "dense": 0.612955
           },
           "gain": 0
         },
@@ -6784,9 +6784,9 @@
           "doc_id": "2023-11-01-258ª-reunião-31-outubro-1-novembro-2023",
           "page": 7,
           "chunk_index": 22,
-          "score": 0.570412,
+          "score": 0.570413,
           "signals": {
-            "dense": 0.570412
+            "dense": 0.570413
           },
           "gain": 0
         },
@@ -6882,9 +6882,9 @@
           "doc_id": "2024-12-11-267ª-reunião-10-11-dezembro-2024",
           "page": 3,
           "chunk_index": 5,
-          "score": 0.643044,
+          "score": 0.643043,
           "signals": {
-            "dense": 0.643044
+            "dense": 0.643043
           },
           "gain": 0
         },
@@ -6904,9 +6904,9 @@
           "doc_id": "2023-06-21-255ª-reunião-20-21-junho-2023",
           "page": 3,
           "chunk_index": 6,
-          "score": 0.6313,
+          "score": 0.631301,
           "signals": {
-            "dense": 0.6313
+            "dense": 0.631301
           },
           "gain": 0
         },
@@ -6981,9 +6981,9 @@
           "doc_id": "2025-01-29-268ª-reunião-28-29-janeiro-2025",
           "page": 3,
           "chunk_index": 5,
-          "score": 0.60929,
+          "score": 0.609289,
           "signals": {
-            "dense": 0.60929
+            "dense": 0.609289
           },
           "gain": 1
         }
@@ -7090,9 +7090,9 @@
           "doc_id": "2023-08-02-256ª-reunião-1-2-agosto-2023",
           "page": 7,
           "chunk_index": 25,
-          "score": 0.620726,
+          "score": 0.620725,
           "signals": {
-            "dense": 0.620726
+            "dense": 0.620725
           },
           "gain": 0
         },
@@ -7177,9 +7177,9 @@
           "doc_id": "2025-03-19-269ª-reunião-18-19-março-2025",
           "page": 3,
           "chunk_index": 6,
-          "score": 0.60524,
+          "score": 0.605239,
           "signals": {
-            "dense": 0.60524
+            "dense": 0.605239
           },
           "gain": 0
         },
@@ -7199,9 +7199,9 @@
           "doc_id": "2024-03-20-261ª-reunião-19-20-março-2024",
           "page": 4,
           "chunk_index": 10,
-          "score": 0.598473,
+          "score": 0.598474,
           "signals": {
-            "dense": 0.598473
+            "dense": 0.598474
           },
           "gain": 0
         },
@@ -7232,9 +7232,9 @@
           "doc_id": "2023-02-01-252ª-reunião-31-janeiro-1-fevereiro-2023",
           "page": 4,
           "chunk_index": 8,
-          "score": 0.579758,
+          "score": 0.579757,
           "signals": {
-            "dense": 0.579758
+            "dense": 0.579757
           },
           "gain": 0
         },
@@ -7319,9 +7319,9 @@
           "doc_id": "2024-07-31-264ª-reunião-30-31-julho-2024",
           "page": 6,
           "chunk_index": 16,
-          "score": 0.693294,
+          "score": 0.693295,
           "signals": {
-            "dense": 0.693294
+            "dense": 0.693295
           },
           "gain": 0
         },
@@ -7396,9 +7396,9 @@
           "doc_id": "2022-10-26-250ª-reunião-25-26-outubro-2022",
           "page": 6,
           "chunk_index": 16,
-          "score": 0.655412,
+          "score": 0.655413,
           "signals": {
-            "dense": 0.655412
+            "dense": 0.655413
           },
           "gain": 0
         },
